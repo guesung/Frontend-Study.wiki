@@ -1,3 +1,5 @@
+## [[🍀 Home|Home]]
+
 ## ✏️ Study
 <details>
   <summary> 📆 1th Study</summary>
